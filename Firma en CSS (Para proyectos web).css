@@ -1,0 +1,6 @@
+/* [TN-2024] - TuNombre Signature */
+body::after {
+    content: "";
+    display: none;
+    /* Firma oculta en CSS */
+}
